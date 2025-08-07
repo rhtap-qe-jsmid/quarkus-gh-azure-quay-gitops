@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: quarkus-gh-azure-quay-repository
+spec:
+  url: https://github.com/rhtap-qe-jsmid/quarkus-gh-azure-quay
